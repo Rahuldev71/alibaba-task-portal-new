@@ -1,0 +1,6 @@
+{
+  "name": "Alibaba Task Portal",
+  "description": "Interactive simulation of the Alibaba and Daraz order-task and withdrawal contract portal with 100% screenshot accuracy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

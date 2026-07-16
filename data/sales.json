@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sale-1720892400000",
+    "productName": "Xiaomi Redmi Note 13 5G (8+256GB)",
+    "buyer": "Anika786",
+    "buyerName": "আনিকা আক্তার",
+    "capital": 18499,
+    "commissionRate": 0.20,
+    "profit": 3700,
+    "timestamp": "11/7/2026, 4:20:00 PM",
+    "type": "site_order"
+  },
+  {
+    "id": "sale-1720912400000",
+    "productName": "GFC VIP 56\" ceiling fan, Made in Pakistan",
+    "buyer": "MUHAMMAD123",
+    "buyerName": "মুহাম্মদ আলী",
+    "capital": 5771,
+    "commissionRate": 0.50,
+    "profit": 2886,
+    "timestamp": "12/7/2026, 9:53:20 AM",
+    "type": "site_order"
+  },
+  {
+    "id": "sale-1720932400000",
+    "productName": "HY320 4K Android 11 Mini Projector",
+    "buyer": "JEWEL",
+    "buyerName": "মোঃ জুয়েল রানা",
+    "capital": 26000,
+    "commissionRate": 0.20,
+    "profit": 5200,
+    "timestamp": "13/7/2026, 11:15:45 AM",
+    "type": "site_order"
+  },
+  {
+    "id": "sale-1720952400000",
+    "productName": "Advanced Bluetooth Smart Watch",
+    "buyer": "YUNIAPRILIAN",
+    "buyerName": "যুনি আপ্রিলিয়ান",
+    "capital": 3530,
+    "commissionRate": 0.20,
+    "profit": 706,
+    "timestamp": "14/7/2026, 8:44:12 AM",
+    "type": "site_order"
+  }
+]

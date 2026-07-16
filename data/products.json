@@ -1,0 +1,254 @@
+[
+  {
+    "id": "batch-1",
+    "name": "Batch 1: Fashion & Technology (20% Comm)",
+    "items": [
+      {
+        "id": "1a",
+        "name": "[FREE/ফ্রি টেস্ট প্রোডাক্ট] The Drop Women's Larissa Vegan Leather Maxi Skirt",
+        "capital": 0,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&q=80&w=300",
+        "description": "প্রিমিয়াম কোয়ালিটির ভেগান লেদার ম্যাক্সি স্কার্ট। অত্যন্ত স্টাইলিশ এবং ক্যাজুয়াল ও ফর্মাল উভয় ব্যবহারের জন্য উপযোগী। দীর্ঘস্থায়ী ও আরামদায়ক ফেব্রিক।",
+        "salesCount": 105
+      },
+      {
+        "id": "1b",
+        "name": "Shinecon G10/G12 New 3D Virtual Reality Gaming Glass",
+        "capital": 1150,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&q=80&w=300",
+        "description": "নতুন প্রযুক্তির শাইনকন ৩ডি ভার্চুয়াল রিয়েলিটি গেমিং গ্লাস। অসাধারণ লেন্স ক্ল্যারিটি এবং আরামদায়ক হেডব্যান্ড ডিজাইন। মোবাইল গেমিং ও ৩ডি মুভি দেখার জন্য বেস্ট চয়েস।",
+        "salesCount": 348
+      },
+      {
+        "id": "1c",
+        "name": "Women Winter Innerwear Set – Velvet Fleece Thermal Suit",
+        "capital": 3199,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&q=80&w=300",
+        "description": "মহিলাদের শীতকালীন ইনারওয়্যার সেট - নরম ভেলভেট ফ্লিস থার্মাল স্যুট। সর্বোচ্চ উষ্ণতা ও মসৃণ টেক্সচার যা অতিরিক্ত শীতেও শরীরকে গরম রাখে।",
+        "salesCount": 182
+      },
+      {
+        "id": "1d",
+        "name": "HY320 4K Android 11 Mini Projector Native 1080P 300ANSI",
+        "capital": 26000,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&q=80&w=300",
+        "description": "Native 1080P রেজোলিউশন সমৃদ্ধ স্মার্ট মিনি প্রজেক্টর। বিল্ট-ইন অ্যান্ড্রয়েড ১১ অপারেটিং সিস্টেম এবং ওয়াই-ফাই সংযোগ সুবিধা। হোম থিয়েটারের জন্য পারফেক্ট।",
+        "salesCount": 94
+      }
+    ]
+  },
+  {
+    "id": "batch-2",
+    "name": "Batch 2: Home Accessories (50% Comm)",
+    "items": [
+      {
+        "id": "2a",
+        "name": "GFC VIP 56\" ceiling fan, Made in Pakistan - Durable",
+        "capital": 5771,
+        "commission": 0.50,
+        "imageUrl": "https://images.unsplash.com/photo-1618945091913-c794025a1768?auto=format&fit=crop&q=80&w=300",
+        "description": "অরিজিনাল পাকিস্তান মেইড জিএফসি সিলিং ফ্যান। ৫৬ ইঞ্চি আকৃতির কপার উইন্ডিং সমৃদ্ধ শক্তিশালী মোটর। কম বিদ্যুৎ খরচে সর্বোচ্চ বাতাস প্রদান করে।",
+        "salesCount": 215
+      },
+      {
+        "id": "2b",
+        "name": "Shinecon G10/G12 New 3D Virtual Reality Gaming Elite",
+        "capital": 6200,
+        "commission": 0.50,
+        "imageUrl": "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&q=80&w=300",
+        "description": "গেমিং এলিট এডিশন শাইনকন ভিআর গ্লাস। উচ্চ মানের ফোকাল অ্যাডজাস্টমেন্ট ও বিল্ট-ইন সাউন্ড ইফেক্ট ড্রাইভার। গেমিংয়ে বাস্তবসম্মত অনুভূতি দেয়।",
+        "salesCount": 112
+      },
+      {
+        "id": "2c",
+        "name": "Naturals Organic Acne Bar Soap – Wholesale Pack",
+        "capital": 12500,
+        "commission": 0.50,
+        "imageUrl": "https://images.unsplash.com/photo-1607006342411-91f11f057ffd?auto=format&fit=crop&q=80&w=300",
+        "description": "অর্গানিক ব্রণ দূরীকরণ সাবান হোলসেল প্যাক। ত্বককে মসৃণ ও উজ্জ্বল করতে ১০০% প্রাকৃতিক উপাদানে তৈরি। সব ধরণের ত্বকে ব্যবহার উপযোগী।",
+        "salesCount": 43
+      },
+      {
+        "id": "2d",
+        "name": "Tianba fine strap, Small dial, Bracelet watch, Fashionable",
+        "capital": 26199,
+        "commission": 0.50,
+        "imageUrl": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&q=80&w=300",
+        "description": "তিয়ানবা চমৎকার ব্রেসলেট টাইপ রিস্ট ওয়াচ। ছোট ডায়াল ও স্টাইলিশ ট্র্যাপ ডিজাইন। ফ্যাশনেবল নারীদের জন্য দারুণ আকর্ষণীয় অ্যাক্সেসরিজ।",
+        "salesCount": 78
+      }
+    ]
+  },
+  {
+    "id": "batch-3",
+    "name": "Batch 3: Home Electronics (20% Comm)",
+    "items": [
+      {
+        "id": "3a",
+        "name": "Canon EOS 800D DSLR Camera – 24.2MP, Dual Pixel Autofocus",
+        "capital": 19037,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=300",
+        "description": "২৪.২ মেগাপিক্সেল সমৃদ্ধ ক্যানন ডিএসএলআর ক্যামেরা। দ্রুত ও নির্ভুল ফোকাসিংয়ের জন্য ডুয়াল পিক্সেল অটোফোকাস প্রযুক্তি। ঝকঝকে ছবি ও ফুল এইচডি ভিডিওর জন্য সেরা।",
+        "salesCount": 65
+      },
+      {
+        "id": "3b",
+        "name": "Shinecon G10/G12 New 3D Virtual Reality Gaming Special",
+        "capital": 28000,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&q=80&w=300",
+        "description": "ভিআর গেমিং স্পেশাল প্রো এডিশন। ৪কে ডলবি ভিশন সাপোর্ট এবং উন্নত রিমোট কন্ট্রোল কিট। হাই-এন্ড গেমারদের জন্য বিশেষভাবে ডিজাইন করা।",
+        "salesCount": 51
+      },
+      {
+        "id": "3c",
+        "name": "Samsung MS23K3513AK-D2 23L Solo MicroWave Oven Premium",
+        "capital": 13386,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?auto=format&fit=crop&q=80&w=300",
+        "description": "স্যামসাং ২৩ লিটার সোলো মাইক্রোওয়েভ ওভেন। দ্রুত খাবার গরম ও ডিফ্রস্ট করতে ট্রিপল ডিস্ট্রিবিউশন সিস্টেম যুক্ত। সিরামিক এনামেল বডি যা পরিষ্কার করা সহজ।",
+        "salesCount": 128
+      },
+      {
+        "id": "3d",
+        "name": "Gree GS-12XCM32 / GS12XCO32 model 1 Ton Split Type Non-Inverter",
+        "capital": 44990,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=300",
+        "description": "গ্রি ব্র্যান্ডের ১ টন স্প্লিট টাইপ নন-ইনভার্টার এসি। অত্যন্ত দ্রুত ঘর ঠাণ্ডা করতে মাল্টি-ফ্যান স্পিড এবং কপার কন্ডেন্সার প্রযুক্তি সমৃদ্ধ। টেকসই বডি।",
+        "salesCount": 89
+      }
+    ]
+  },
+  {
+    "id": "batch-4",
+    "name": "Batch 4: Mobile & Jewelry (20% Comm)",
+    "items": [
+      {
+        "id": "4a",
+        "name": "LIMITED OFFER: OPPO A3 | 6GB RAM + 256GB ROM Dual Sim",
+        "capital": 41579,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=300",
+        "description": "ওপ্পো এ৩ স্মার্টফোন (৬জিবি র‍্যাম ও ২৫৬জিবি রম)। চমৎকার ডুয়াল সিম এবং শক্তিশালী ব্যাটারি ব্যাকআপ। মাল্টিটাস্কিং ও হেভি ইউজের জন্য পারফেক্ট ডিভাইস।",
+        "salesCount": 312
+      },
+      {
+        "id": "4b",
+        "name": "Xiaomi Redmi Note 13 5G (8+256GB) Display: 6.67\" AMOLED",
+        "capital": 18499,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&q=80&w=300",
+        "description": "শাওমি রেডমি নোট ১৩ ৫জি এডিশন। ৬.৬৭ ইঞ্চি এমোলেড ডিসপ্লে এবং ১০৮ মেগাপিক্সেল ট্রিপল ক্যামেরা সেটআপ। গেমার ও ফটোগ্রাফি লাভারদের জন্য দুর্দান্ত চয়েস।",
+        "salesCount": 421
+      },
+      {
+        "id": "4c",
+        "name": "VISION Front Loading Washing Machine 6kg VE - Energy Saving",
+        "capital": 36800,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2?auto=format&fit=crop&q=80&w=300",
+        "description": "ভিশন ফ্রন্ট লোডিং ওয়াশিং মেশিন (৬ কেজি)। এনার্জি সেভিং ইনভার্টার মোটর ও ডিজিটাল ডিসপ্লে প্যানেল। খুব কম সময়ে ও নিরাপদে কাপড় ধুয়ে দেয়।",
+        "salesCount": 77
+      },
+      {
+        "id": "4d",
+        "name": "Big Blue Saphire Ring, Mens Saphire Ring, Natural Saphire 925 Silver",
+        "capital": 31500,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&q=80&w=300",
+        "description": "পুরুষদের জন্য খাঁটি নীলকান্তমণি (স্যাফায়ার) আংটি। ৯২৫ পিওর স্টার্লিং সিলভার বডি এবং গর্জিয়াস হ্যান্ডমেড কারুকাজ করা ডিজাইন। ক্লাসিক ও লাক্সারি ভাইব।",
+        "salesCount": 35
+      }
+    ]
+  },
+  {
+    "id": "batch-5",
+    "name": "Batch 5: High Value Appliances (20% Comm)",
+    "items": [
+      {
+        "id": "5a",
+        "name": "GREE PORTABLE AIR CONDITIONER GP-12NLF - High Efficiency",
+        "capital": 51990,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1621905251201-9a7428f6eb6a?auto=format&fit=crop&q=80&w=300",
+        "description": "গ্রি পোর্টেবল এসি ১ টন। চাকা যুক্ত সহজ মুভিং ডিজাইন, কোনো ঝামেলা ছাড়াই ঘরের যেকোনো স্থানে বসানো যায়। দ্রুত ও শক্তিশালী কুলিং দিতে পারফেক্ট।",
+        "salesCount": 114
+      },
+      {
+        "id": "5b",
+        "name": "Hanco Semi Instant Electric Water Heater - Smart Electric Geyser",
+        "capital": 20499,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=300",
+        "description": "হ্যানকো সেমি ইনস্ট্যান্ট ওয়াটার হিটার। স্মার্ট থার্মোস্ট্যাট কন্ট্রোল ও ট্রিপল সেফটি প্রটেকশন। মাত্র কয়েক সেকেন্ডের মধ্যে চমৎকার গরম জল নিশ্চিত করে।",
+        "salesCount": 149
+      },
+      {
+        "id": "5c",
+        "name": "Philips 2-in-1 Air Purifier and Fan AMF765/30 (Free Shipping)",
+        "capital": 220011,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1585338111114-486aa6626490?auto=format&fit=crop&q=80&w=300",
+        "description": "ফিলিপস ২-ইন-১ এয়ার পিউরিফায়ার ও কুলিং ফ্যান। হেপা ফিল্টার যুক্ত যা ৯৯.৯৭% ব্যাকটিরিয়া ও এলার্জেন দূর করে বাতাসকে বিশুদ্ধ রাখে। ফিজিক্যাল বা রিমোট কন্ট্রোল সুবিধা।",
+        "salesCount": 24
+      },
+      {
+        "id": "5d",
+        "name": "Home Office & Workspace Desk Table Space-Saving Computer Gaming",
+        "capital": 18345,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&q=80&w=300",
+        "description": "মিনিমালিস্ট ও স্পেস সেভিং কম্পিউটার ও গেমিং ডেস্ক। টেকসই মেটাল ফ্রেম এবং মসৃণ কাঠের টপ বোর্ড। অফিস ও বাসাবাড়িতে কাজের জন্য নিখুঁত ডিজাইন।",
+        "salesCount": 194
+      }
+    ]
+  },
+  {
+    "id": "batch-6",
+    "name": "Batch 6: Everyday Essentials (20% Comm)",
+    "items": [
+      {
+        "id": "6a",
+        "name": "Advanced Bluetooth Smart Watch Without Sim Support",
+        "capital": 3530,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&q=80&w=300",
+        "description": "অ্যাডভান্সড ব্লুটুথ স্মার্টওয়াচ। চমৎকার আইপি৬৮ ওয়াটারপ্রুফ বডি এবং হার্ট রেট ও স্লিপ মনিটরিং সুবিধা। অল-ডে লাইফস্টাইল ট্র্যাকিংয়ের জন্য অত্যন্ত উপযোগী।",
+        "salesCount": 284
+      },
+      {
+        "id": "6b",
+        "name": "OLEVS 6686 Automatic mechanical ladies' watch diamond heart",
+        "capital": 6396,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&q=80&w=300",
+        "description": "নারীদের জন্য গর্জিয়াস ওলেভস অটোমেটিক মেকানিক্যাল ওয়াচ। হার্ট শেপ ডায়াল ও ডায়মন্ড ইনলে কারুকাজ। সেলফ-উইন্ডিং টেকনোলজি যুক্ত লাক্সারিয়াস ঘড়ি।",
+        "salesCount": 156
+      },
+      {
+        "id": "6c",
+        "name": "GFC Vip Old Plus Ceiling Fan 56 inches Copper Windings",
+        "capital": 7000,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1618945091913-c794025a1768?auto=format&fit=crop&q=80&w=300",
+        "description": "জিএফসি সিলিং ফ্যান ওল্ড প্লাস এডিশন। শক্তিশালী মোটর এবং অতিরিক্ত কপার কয়েল উইন্ডিং যা দীর্ঘস্থায়ী পারফরম্যান্স ও শব্দহীন শক্তিশালী বাতাস নিশ্চিত করে।",
+        "salesCount": 234
+      },
+      {
+        "id": "6d",
+        "name": "Air Fryer - Imported - New Model - 1500 Watts 18L",
+        "capital": 13997,
+        "commission": 0.20,
+        "imageUrl": "https://images.unsplash.com/photo-1621972750749-0fbb1abb7736?auto=format&fit=crop&q=80&w=300",
+        "description": "১৮ লিটার বড় ধারণ ক্ষমতা সম্পন্ন ইমপোর্টেড এয়ার ফ্রায়ার। ১৫০০ ওয়াট ক্ষমতাসম্পন্ন যা বিনা তেলে বা সামান্য তেলে খাবারকে অত্যন্ত কুড়কুড়ে ও সুস্বাদুভাবে ভাজি করে।",
+        "salesCount": 185
+      }
+    ]
+  }
+]
